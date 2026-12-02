@@ -1,9 +1,7 @@
 module Main where
 
-import Data.List (sort, sortBy)
-import Data.List.Split (splitWhen, splitOn)
-import Debug.Trace (traceShow)
-import Data.Ord (Ordering, comparing)
+import Data.List (sortBy)
+import Data.Ord (comparing)
 
 start = "roygbvroygbvroygbvroygbvroygbvroygbvroygbvroygbv"
 waypoints = drop 1 start ++ cycle start
