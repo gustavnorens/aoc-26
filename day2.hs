@@ -3,7 +3,7 @@ module Main where
 import Data.List (sortBy)
 import Data.Ord (comparing)
 
-start = "roygbvroygbvroygbvroygbvroygbvroygbvroygbvroygbv"
+start = "roygbv"
 waypoints = drop 1 start ++ cycle start
 
 main :: IO ()
