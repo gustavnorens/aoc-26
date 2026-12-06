@@ -10,7 +10,7 @@ main = do
   print $ barcode $ filter (/= '\n') input
 
 barcode :: String -> Int
-barcode s = let xs = zipWith const [1 ..] s in snd . head . filter fst $ zip (map (success s) xs) [1 ..]
+barcode s = let nums = zipWith const [1 ..] s in snd . head . filter fst $ zip (map (success s) nums) [1 ..]
 
 good :: String -> String -> Bool
 good _ [] = True
