@@ -17,14 +17,9 @@ recurse len pos =
   if pos <= len
     then return (pos - 1)
     else do
-      low <- find_range_low len pos
-      root <- find_root len pos
-      recurse len (2 * root - 1 - (pos - low))
-
-find_range_low :: Int -> Int -> Maybe Int
-find_range_low len pos = do
-  r <- find_root len pos
-  return $ len + r * (r - 1) `div` 2 + 1
+      r <- find_root len pos
+      let low = len + r * (r - 1) `div` 2 + 1
+      recurse len (2 * r - 1 - (pos - low))
 
 find_root :: Int -> Int -> Maybe Int
 find_root len pos = do
